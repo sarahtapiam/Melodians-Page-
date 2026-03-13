@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    
+    <meta charset="UTF-8">
+    <meta name="description" content="Music Platform, Plataforma de Música">
+    <meta name="keywords" content="Music, Song, Album, Artist, Musica, Cancion, Album, Artista">
+    <meta name="author" content="Sarah Tapia">
+    <meta name="robots" content="index, follow">
+    <title>MELODIANS</title>
+
+<!-- favicon -->
+<link rel="icon" href="img/logo.png">
+
+<!-- google fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+<!-- bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- icons -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+
+<link rel="stylesheet" href="css/estilos.css">
+<link rel="stylesheet" href="css/estilos2.css">
+
+</head>
+
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark navbar-musica fixed-top">
+<div class="container-fluid">
+
+<a class="navbar-brand logo-container" href="#">
+<img src="img/logo.png" class="logo">
+<span>Melodians</span>
+</a>
+
+<ul class="navbar-nav">
+
+<li class="nav-item">
+<li class="nav-item">
+<a class="nav-link" href="index.html">Dashboard
+</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#">Explore</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#">Genres</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#">Artist</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="#">Top Album</a>
+</li>
+
+</ul>
+
+<form class="d-flex ms-auto search-bar">
+<input class="form-control me-2" type="search" placeholder="Buscar música...">
+<button class="btn btn-light">
+<i class="bi bi-search-heart"></i>
+</button>
+</form>
+
+<button onclick="modoOscuro()" class="btn btn-light boton-modo">
+<i class="bi bi-lightbulb-off"></i>
+</button>
+
+</div>
+</nav>
+
+<!-- SECCION ARTISTA -->
+
+<section class="seccion-artista">
+
+<div class="imagen-artista">
+
+<img src="img/mjwp.jpg" class="img-artista">
+
+<div class="gradiente"></div>
+
+<div class="texto-artista container">
+
+<h1>Michael Jackson</h1>
+
+<p>
+Michael Jackson fue un cantante, compositor y bailarín estadounidense nacido el 29 de agosto de 1958 en Gary, Indiana. Es conocido como el “Rey del Pop” y es uno de los artistas más importantes de la historia de la música.
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- POPULAR ALBUMS -->
+
+<section class="albums container">
+
+<div class="titulo-albums">
+
+<h3>Albumes populares y singles</h3>
+
+<a href="#">See All >></a>
+
+</div>
+
+<hr>
+
+<div class="row">
+
+<!-- ALBUM IZQUIERDA -->
+<div class="col-md-6">
+
+<div class="album-item">
+
+<span class="numero">1 ▲</span>
+
+<img src="img/Michael Jackson - Thriller (1982).jpg" class="album-img">
+
+<div>
+<b>Thriller</b><br>
+<small>Michael Jackson</small>
+</div>
+
+</div>
+
+<div class="album-item mt-4">
+
+<span class="numero">2 ▼</span>
+
+<img src="img/Bad (1987).jpg"class="album-img">
+
+<div>
+<b>Bad</b><br>
+<small>Michael Jackson</small>
+</div>
+
+</div>
+
+
+<div class="album-item mt-4">
+
+<span class="numero">2 ▼</span>
+
+<img src="img/Dangerous 1991.jpg" class="album-img">
+
+<div>
+<b>Dangerous</b><br>
+<small>Michael Jackson</small>
+</div>
+
+</div>
+
+
+</div>
+
+<!-- LISTA DERECHA -->
+<div class="col-md-6 lista-albums">
+
+<div class="single-player">
+<img src="img/Michael Jackson - Thriller (1982).jpg" class="single-cover">
+
+<div class="single-info">
+<b>Billie Jean</b>
+<small>Michael Jackson</small>
+
+
+<div class="barra">
+<div class="progreso" id="barra1"></div>
+</div>
+</div>
+
+<button class="play-btn" onclick="fakePlay('barra1', this)">
+<i class="bi bi-play-fill"></i>
+</button>
+</div>
+
+
+<div class="single-player">
+<img src="img/Michael Jackson - Thriller (1982).jpg" class="single-cover">
+
+<div class="single-info">
+<b>Thriller</b>
+<small>Michael Jackson</small>
+
+
+<div class="barra">
+<div class="progreso" id="barra2"></div>
+</div>
+</div>
+
+<button class="play-btn" onclick="fakePlay('barra2', this)">
+<i class="bi bi-play-fill"></i>
+</button>
+</div>
+
+
+<div class="single-player">
+<img src="img/Bad (1987).jpg" class="single-cover">
+
+<div class="single-info">
+<b>Smooth Criminal</b>
+<small>Michael Jackson</small>
+
+
+<div class="barra">
+<div class="progreso" id="barra3"></div>
+</div>
+</div>
+
+<button class="play-btn" onclick="fakePlay('barra3', this)">
+<i class="bi bi-play-fill"></i>
+</button>
+</div>
+
+
+<div class="single-player">
+<img src="img/Bad (1987).jpg" class="single-cover">
+
+<div class="single-info">
+<b>Man in the Mirror</b>
+<small>Michael Jackson</small>
+
+<div class="barra">
+<div class="progreso" id="barra4"></div>
+</div>
+</div>
+
+<button class="play-btn" onclick="fakePlay('barra4', this)">
+<i class="bi bi-play-fill"></i>
+</button>
+</div>
+
+
+<div class="single-player">
+<img src="img/Dangerous 1991.jpg" class="single-cover">
+
+<div class="single-info">
+<b>Black or White</b>
+<small>Michael Jackson</small>
+
+<div class="barra">
+<div class="progreso" id="barra5"></div>
+</div>
+</div>
+
+<button class="play-btn" onclick="fakePlay('barra5', this)">
+<i class="bi bi-play-fill"></i>
+</button>
+</div>
+
+
+<div class="single-player">
+<img src="img/Dangerous 1991.jpg" class="single-cover">
+
+<div class="single-info">
+<b>Remember the Time</b>
+<small>Michael Jackson</small>
+
+<div class="barra">
+<div class="progreso" id="barra6"></div>
+</div>
+</div>
+
+<button class="play-btn" onclick="fakePlay('barra6', this)">
+<i class="bi bi-play-fill"></i>
+</button>
+</div>
+
+</div>
+</div>
+
+</section>
+
+
+<!-- PIE DE PAGINA -->
+<footer class="pie">
+
+<div class="contenedor-pie">
+
+<hr>
+
+<div class="row">
+
+<!-- LOGO -->
+<div class="col-md-3 logo-pie">
+<img src="img/logo.png" class="logo-mini">
+<span>Melodians</span>
+</div>
+
+<!-- EMPRESA -->
+<div class="col-md-2">
+<h6>Empresa</h6>
+<p>About</p>
+<p>Jobs</p>
+<p>For the Record</p>
+</div>
+
+<!-- COMUNIDADES -->
+<div class="col-md-2">
+<h6>Comunidades</h6>
+<p>For Artists</p>
+<p>Developers</p>
+<p>Brands</p>
+<p>Investors</p>
+</div>
+
+<!-- LINKS -->
+<div class="col-md-2">
+<h6>Links</h6>
+<a href="intereses.html">Intereses</a>
+<a href="contacto.html"><p>Help</p></a>
+</div>
+
+<!-- REDES -->
+<div class="col-md-3 redes text-end">
+
+<a href="https://www.instagram.com" target="_blank">
+<i class="bi bi-instagram"></i>
+</a>
+
+<a href="https://twitter.com" target="_blank">
+<i class="bi bi-twitter-x"></i>
+</a>
+
+<a href="https://www.facebook.com" target="_blank">
+<i class="bi bi-facebook"></i>
+</a>
+
+</div>
+
+<div class="pie-abajo">
+
+<a href="legal.html">Legal</a>
+<a href="privacidad.html">Privacy</a>
+<a href="cookies.html">Cookies</a>
+<a href="contacto.html">Contact</a>
+
+<span class="pais">
+<i class="bi bi-globe"></i> Dominican Republic
+</span>
+
+</div>
+
+</div>
+
+</footer>
+</body>
+
+
+<script src="js/script2.js">
+    
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+const popoverTriggerList = document.querySelectorAll('[data-bs-toggle="popover"]')
+popoverTriggerList.forEach(el => new bootstrap.Popover(el))
+</script>
+
+
+
+</html>
